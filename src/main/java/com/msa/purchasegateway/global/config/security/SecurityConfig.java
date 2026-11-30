@@ -87,6 +87,8 @@ public class SecurityConfig {
                                                 HttpMethod.POST,
                                                 "/api/v1/orders",
                                                 "/api/v1/orders/*/payment-attempts",
+                                                // 결제 전 취소도 기존 구매자 인증과 제한을 적용합니다.
+                                                "/api/v1/orders/*/cancellation",
                                                 "/api/v1/orders/*/purchase-confirmation",
                                                 "/api/v1/orders/*/inquiries",
                                                 "/api/v1/orders/*/inquiries/*/messages",
